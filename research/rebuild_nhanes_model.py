@@ -24,9 +24,9 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "work" / "nhanes_raw"
-OUTPUT = Path(__file__).resolve().parents[1] / "public" / "data" / "nhanes_model.json"
+OUTPUT = ROOT / "public" / "data" / "nhanes_model.json"
 TIMES = np.arange(0, 37, 3, dtype=float)
 
 SOURCES = {
